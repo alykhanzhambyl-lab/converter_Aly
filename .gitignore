@@ -21,3 +21,7 @@ htmlcov/
 .vscode/
 .idea/
 *.code-workspace
+
+.pdf
+.pptx
+
